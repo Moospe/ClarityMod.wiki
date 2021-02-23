@@ -15,30 +15,23 @@ Optional Recommended Step 0: Copy this (Unzipped) Folder to your wizard of legen
 
 Run game via steam, Enjoy! (You can confirm the mod is working and the installed mod version by the description of the museum ticket relic.
 
-========================Updateing from older versions (Of clarity)=======================
-
+# Updating from older versions (Of clarity)
 The Easy Method: Wizard of legend supports cloud saves, so open up the wizard of legend folder, then uninstall the game on steam. After, delete the entire wizard of legend folder. reinstall the game, then scroll up to first time install.
-
-
 
 The More Complex Method: The most surefire way to update without ANY problems between mods, mod versions, game versions, and compatibility, is to do the following. (Don't worry your save files are safe!)
 
 In the game directory, Delete the folder called   PartialityHashes   then in WizardOfLegend_Data delete   Managed   and   Managed_Backup.   After, in steam select the game, right click, properties, local files, and hit verify integrity of game files. After this is done just copy the new version of the mod over to the game directorys mods folder where you put the previous versions, then open partiality again and select the game and re-apply this and any other mods you want to use. (in the future, we will come up with a better method, sorry!)
 
-
-
 as a note on shareing this mod. if you try and share just the mod's dll over discord for people to drag and drop into their mod folder, discord automatically renames the file to have underscores. so it will have to be sent in a zipped folder. 
 
 
 
-====================Online Multiplayer============================
-
+# Online Multiplayer
 Online multiplayer is possible and easy. just use parsec, aprogram that lets you play ANY game in online multiplayer! https://www.parsecgaming.com/
 
 in the offical wizard of legend discord, the LFG channel is for people to chat and get together for multiplayer.
 
-========================To Uninstall===========================
-
+# To Uninstall
 If you ever want to uninstall this mod, in partiality, simply run partiality launcher.bat and then uncheck the mod's name and hit Apply Mods.
 
 Or, just nuke the entire wizard of legend folder and reinstall the game. save files are kept on steam cloud, so reinstalling keeps save files :)
