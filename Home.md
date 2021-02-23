@@ -1,6 +1,6 @@
 Welcome to the ClarityMod wiki!
 
-==========================To Install=======================
+# To Install
 This is for a fresh install, if you just want to update from a previous version, scroll down to updateing instead. 
 
 Optional Recommended Step 0: Copy this (Unzipped) Folder to your wizard of legend install location. 
